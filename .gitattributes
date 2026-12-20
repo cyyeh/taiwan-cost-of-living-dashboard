@@ -1,0 +1,5 @@
+# 保留官方原檔與儀表板來源 JSON 的雜湊
+data/raw/** -text
+data/processed/*.json text eol=lf
+dashboard/data/dashboard-data.js text eol=lf
+scripts/*.sh text eol=lf

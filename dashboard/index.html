@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f3">
+  <title>台灣物價、房價與薪資｜統計儀表板</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="data/dashboard-data.js"></script>
+  <script defer src="assets/charts.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <span class="wordmark"><span class="wordmark-icon" aria-hidden="true"><i></i><i></i><i></i></span>台灣生活統計</span>
+      <a class="header-link" data-route="sources" href="#sources">資料來源 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <nav class="navigation" aria-label="分析視角">
+    <div class="shell nav-track">
+      <a data-route="time" href="#time">時間與購買力</a>
+      <a data-route="region" href="#region">地區對比</a>
+      <a data-route="wage" href="#wage">薪資結構與分布</a>
+      <a data-route="calc" href="#calc">購屋負擔試算</a>
+    </div>
+  </nav>
+  <main class="shell" id="main-content" tabindex="-1"></main>
+  <footer class="footer"><div class="shell"><span>台灣物價、房價與薪資</span><a data-route="sources" href="#sources">統計口徑與資料清冊 <span aria-hidden="true">↗</span></a></div></footer>
+  <dialog id="source-dialog" aria-labelledby="drawer-title">
+    <div class="drawer-head">
+      <h2 id="drawer-title">資料來源</h2>
+      <form method="dialog"><button type="submit" class="button ghost" aria-label="關閉資料來源">關閉</button></form>
+    </div>
+    <div id="drawer-body"></div>
+  </dialog>
+  <noscript><p class="shell">請啟用 JavaScript，以使用圖表、篩選與購屋試算。</p></noscript>
+</body>
+</html>

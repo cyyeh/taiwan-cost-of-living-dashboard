@@ -1,0 +1,731 @@
+{
+  "schema_version": "1.0",
+  "generated_by": "Data_Architect 來源盤點（2026-12-21 實測可下載）",
+  "note": "本清單為 scripts/fetch_sources.py 唯一下載依據；全部為免登入公開資料。method：GET=直接下載；GET_JSON=帶 params 的 GET；POST_FORM_E3030=先取 token 後 POST 表單；REFERENCE=僅供引用不下載。",
+  "sources": [
+    {
+      "source_id": "dgbas_cpi_basic_monthly",
+      "agency": "行政院主計總處",
+      "title": "消費者物價基本分類指數（月，含年增率）",
+      "dataset": "政府資料開放平臺 #6019 / 總體統計資料庫 A030101015",
+      "landing": "https://data.gov.tw/dataset/6019",
+      "method": "GET",
+      "format": "xml",
+      "files": [
+        {
+          "name": "pr0101a1m.xml",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/230555/pr0101a1m.xml"
+        }
+      ],
+      "verified_coverage": "1981M01–2026M11（月）",
+      "base": "民國110年=100",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "dgbas_cpi_long_table",
+      "agency": "行政院主計總處",
+      "title": "消費者物價指數及其年增率（銜接表，含官方年平均「累計平均」）",
+      "dataset": "主計總處統計專區 > 物價指數 > 統計表",
+      "landing": "https://www.stat.gov.tw/cp.aspx?n=2665",
+      "method": "GET",
+      "format": "xls",
+      "files": [
+        {
+          "name": "cpispl.xls",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10315/2729/cpispl.xls"
+        }
+      ],
+      "verified_coverage": "民國48年(1959)–115年11月；年平均至114年(2025)",
+      "base": "民國110年=100",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "dgbas_cpi_rent_table",
+      "agency": "行政院主計總處",
+      "title": "消費者物價房租類指數及其年增率（銜接表，含區域別房租年增率）",
+      "dataset": "主計總處統計專區 > 物價指數 > 統計表",
+      "landing": "https://www.stat.gov.tw/cp.aspx?n=2665",
+      "method": "GET",
+      "format": "xls",
+      "files": [
+        {
+          "name": "cpisplrent.xls",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10315/2729/cpisplrent.xls"
+        }
+      ],
+      "verified_coverage": "民國70年(1981)–115年11月",
+      "base": "民國110年=100",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "dgbas_wage_total_monthly",
+      "agency": "行政院主計總處",
+      "title": "歷年受僱員工每人每月總薪資（按性別、行業；含年資料列）",
+      "dataset": "政府資料開放平臺 #9634",
+      "landing": "https://data.gov.tw/dataset/9634",
+      "method": "GET",
+      "format": "xml",
+      "files": [
+        {
+          "name": "mp05001.xml",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/230037/mp05001.xml"
+        }
+      ],
+      "verified_coverage": "1980–2025（年）、1980M01–2026M10（月；2026 年為Ⓟ初步值）",
+      "base": "名目，新臺幣元",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "dgbas_wage_regular_monthly",
+      "agency": "行政院主計總處",
+      "title": "歷年受僱員工每人每月經常性薪資（按性別、行業；含年資料列）",
+      "dataset": "政府資料開放平臺 #9663",
+      "landing": "https://data.gov.tw/dataset/9663",
+      "method": "GET",
+      "format": "xml",
+      "files": [
+        {
+          "name": "mp05002.xml",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/230037/mp05002.xml"
+        }
+      ],
+      "verified_coverage": "1980–2025（年）、1980M01–2026M10（月）",
+      "base": "名目，新臺幣元",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "agency": "行政院主計總處",
+      "title": "114年全年薪資及生產力統計新聞稿與附表（含官方實質薪資檢核值、經常性薪資中位數）",
+      "dataset": "主計總處統計專區 > 薪資及生產力統計 > 新聞稿（114年全年）",
+      "landing": "https://www.stat.gov.tw/News_Content.aspx?n=2724&s=235863",
+      "method": "GET",
+      "format": "xlsx+pdf",
+      "files": [
+        {
+          "name": "1-薪資及生產力統計新聞稿11412.pdf",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/1-%E8%96%AA%E8%B3%87%E5%8F%8A%E7%94%9F%E7%94%A2%E5%8A%9B%E7%B5%B1%E8%A8%88%E6%96%B0%E8%81%9E%E7%A8%BF11412.pdf"
+        },
+        {
+          "name": "表1.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A81.xlsx"
+        },
+        {
+          "name": "表2.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A82.xlsx"
+        },
+        {
+          "name": "表3.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A83.xlsx"
+        },
+        {
+          "name": "表4.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A84.xlsx"
+        },
+        {
+          "name": "表5.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A85.xlsx"
+        },
+        {
+          "name": "表6.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A86.xlsx"
+        },
+        {
+          "name": "表7.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A87.xlsx"
+        },
+        {
+          "name": "表8.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A88.xlsx"
+        },
+        {
+          "name": "表9.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A89.xlsx"
+        },
+        {
+          "name": "表10.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A810.xlsx"
+        },
+        {
+          "name": "表11.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A811.xlsx"
+        },
+        {
+          "name": "表12.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A812.xlsx"
+        },
+        {
+          "name": "表13.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A813.xlsx"
+        },
+        {
+          "name": "表14.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A814.xlsx"
+        },
+        {
+          "name": "表15.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A815.xlsx"
+        },
+        {
+          "name": "表16.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A816.xlsx"
+        }
+      ],
+      "verified_coverage": "附表：109年(2020)–114年(2025)",
+      "base": "實質薪資以 CPI 民國110年=100 平減",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2025",
+      "agency": "行政院主計總處",
+      "title": "114年工業及服務業受僱員工全年總薪資中位數及分布統計結果（表1–表9）",
+      "dataset": "主計總處統計專區 > 薪資中位數及分布統計",
+      "landing": "https://www.stat.gov.tw/News_Content.aspx?n=2716&s=236912",
+      "method": "GET",
+      "format": "xlsx",
+      "files": [
+        {
+          "name": "表1　工業及服務業四等分位組分界點之全年總薪資-本國籍全時受僱員工.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A81%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%9B%9B%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx"
+        },
+        {
+          "name": "表2　工業及服務業十等分位組分界點之全年總薪資-本國籍全時受僱員工.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A82%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%8D%81%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx"
+        },
+        {
+          "name": "表3　工業及服務業四等分位組分界點之全年總薪資-全體受僱員工.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A83%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%9B%9B%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx"
+        },
+        {
+          "name": "表4　工業及服務業十等分位組分界點之全年總薪資-全體受僱員工.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A84%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%8D%81%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx"
+        },
+        {
+          "name": "表5　工業及服務業全年總薪資中位數-本國籍全時受僱員工按特性別分.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A85%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87%E4%B8%AD%E4%BD%8D%E6%95%B8-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E7%89%B9%E6%80%A7%E5%88%A5%E5%88%86.xlsx"
+        },
+        {
+          "name": "表6　工業及服務業全年總薪資中位數-全體受僱員工按特性別分.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A86%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87%E4%B8%AD%E4%BD%8D%E6%95%B8-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E7%89%B9%E6%80%A7%E5%88%A5%E5%88%86.xlsx"
+        },
+        {
+          "name": "表7　工業及服務業四等分位組分界點之全年總薪資-本國籍全時受僱員工按特性別分.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A87%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%9B%9B%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E7%89%B9%E6%80%A7%E5%88%A5%E5%88%86.xlsx"
+        },
+        {
+          "name": "表8　工業及服務業四等分位組分界點之全年總薪資-全體受僱員工按特性別分.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A88%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%9B%9B%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E7%89%B9%E6%80%A7%E5%88%A5%E5%88%86.xlsx"
+        },
+        {
+          "name": "表9　工業及服務業全年總薪資-本國籍全時受僱員工按市縣別分.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A89%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E5%B8%82%E7%B8%A3%E5%88%A5%E5%88%86.xlsx"
+        }
+      ],
+      "verified_coverage": "108年(2019)–114年(2025)；縣市別表9為111–114年(2022–2025)",
+      "base": "名目，萬元",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2023",
+      "agency": "行政院主計總處",
+      "title": "112年工業及服務業受僱員工全年總薪資中位數及分布統計結果（已依110年普查追溯校正）",
+      "dataset": "主計總處統計專區 > 薪資中位數及分布統計",
+      "landing": "https://www.stat.gov.tw/News_Content.aspx?n=2716&s=234206",
+      "method": "GET",
+      "format": "xlsx",
+      "files": [
+        {
+          "name": "表1　工業及服務業四等分位組分界點之全年總薪資-全體受僱員工.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/234206/%E8%A1%A81%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%9B%9B%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx"
+        },
+        {
+          "name": "表2　工業及服務業十等分位組分界點之全年總薪資-全體受僱員工.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/234206/%E8%A1%A82%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%8D%81%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx"
+        },
+        {
+          "name": "表3　工業及服務業全年總薪資中位數-全體受僱員工.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/234206/%E8%A1%A83%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87%E4%B8%AD%E4%BD%8D%E6%95%B8-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx"
+        },
+        {
+          "name": "表4　工業及服務業全年總薪資中位數-本國籍全時受僱員工.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/234206/%E8%A1%A84%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87%E4%B8%AD%E4%BD%8D%E6%95%B8-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx"
+        },
+        {
+          "name": "表5　工業及服務業四等分位組分界點之全年總薪資-全體受僱員工按特性別分.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/234206/%E8%A1%A85%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%9B%9B%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E7%89%B9%E6%80%A7%E5%88%A5%E5%88%86.xlsx"
+        },
+        {
+          "name": "表6　工業及服務業四等分位組分界點之全年總薪資-本國籍全時受僱員工按特性別分.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/234206/%E8%A1%A86%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%9B%9B%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E7%89%B9%E6%80%A7%E5%88%A5%E5%88%86.xlsx"
+        },
+        {
+          "name": "表7　工業及服務業全年總薪資-本國籍全時受僱員工按縣市別分.xlsx",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/234206/%E8%A1%A87%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E7%B8%A3%E5%B8%82%E5%88%A5%E5%88%86.xlsx"
+        }
+      ],
+      "verified_coverage": "表1/表2：102年(2013)–112年(2023)；表7縣市別：109–112年(2020–2023)",
+      "base": "名目，萬元",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "dgbas_fies_key_indicators",
+      "agency": "行政院主計總處",
+      "title": "家庭收支調查－家庭收支重要指標（每戶/每人可支配所得平均數與中位數、消費支出）",
+      "dataset": "政府資料開放平臺 #6429",
+      "landing": "https://data.gov.tw/dataset/6429",
+      "method": "GET",
+      "format": "csv",
+      "files": [
+        {
+          "name": "001-家庭收支重要指標.csv",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/232214/001-%E5%AE%B6%E5%BA%AD%E6%94%B6%E6%94%AF%E9%87%8D%E8%A6%81%E6%8C%87%E6%A8%99.csv"
+        }
+      ],
+      "verified_coverage": "1976–2025（年）",
+      "base": "名目，新臺幣元",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "dgbas_fies_disp_income_by_county",
+      "agency": "行政院主計總處",
+      "title": "家庭收支調查－平均每戶可支配所得按區域別分",
+      "dataset": "政府資料開放平臺 #9415",
+      "landing": "https://data.gov.tw/dataset/9415",
+      "method": "GET",
+      "format": "csv",
+      "files": [
+        {
+          "name": "006-平均每戶可支配所得按區域別分.csv",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/232214/006-%E5%B9%B3%E5%9D%87%E6%AF%8F%E6%88%B6%E5%8F%AF%E6%94%AF%E9%85%8D%E6%89%80%E5%BE%97%E6%8C%89%E5%8D%80%E5%9F%9F%E5%88%A5%E5%88%86.csv"
+        }
+      ],
+      "verified_coverage": "1998–2025（年），臺灣地區＋20縣市",
+      "base": "名目，新臺幣元",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "dgbas_real_wage_definition",
+      "agency": "行政院主計總處",
+      "title": "答客問：實質薪資如何計算（實質薪資＝名目薪資÷CPI×100）",
+      "dataset": "參考文件（不下載）",
+      "landing": "https://www.stat.gov.tw/News_Content.aspx?n=2725&s=102923",
+      "method": "REFERENCE",
+      "format": "html",
+      "files": [],
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "moi_hpi_api",
+      "agency": "內政部（不動產資訊平台）",
+      "title": "住宅價格指數（季；全國及六都）",
+      "dataset": "不動產資訊平台 > 價格指標 > 住宅價格指數（group11）",
+      "landing": "https://pip.moi.gov.tw/Publicize/Info/E2010",
+      "method": "GET_JSON",
+      "format": "json",
+      "files": [
+        {
+          "name": "hpi_group11.json",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/E2010Data",
+          "params": {
+            "dataGroup": "group11",
+            "f01": "101Q1",
+            "f02": "115Q4",
+            "f03": "全國,臺北市,新北市,桃園市,臺中市,臺南市,高雄市,"
+          }
+        }
+      ],
+      "notes": "f01/f02 必須用民國季別（如 101Q1）；西元格式回傳空表。",
+      "verified_coverage": "101Q3(2012Q3)–115Q2(2026Q2)",
+      "base": "民國105年全年=100",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "moi_hpi_release_pdf",
+      "agency": "內政部（不動產資訊平台）",
+      "title": "115年第2季住宅價格指數發布內容（表2 為全期歷史值，用於交叉核對 API）",
+      "dataset": "不動產資訊平台 > 住宅價格指數",
+      "landing": "https://pip.moi.gov.tw/Publicize/Info/E1060",
+      "method": "GET",
+      "format": "pdf",
+      "files": [
+        {
+          "name": "hpi_115Q2.pdf",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/115Q2%E4%BD%8F%E5%AE%85%E5%83%B9%E6%A0%BC%E6%8C%87%E6%95%B8%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9.pdf"
+        }
+      ],
+      "verified_coverage": "101Q3–115Q2",
+      "base": "民國105年全年=100",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "agency": "內政部（不動產資訊平台）",
+      "title": "房價負擔能力指標統計成果（逐季發布 PDF；房價所得比、房貸／貸款負擔率；全國及各縣市）",
+      "dataset": "不動產資訊平台 > 房價負擔能力統計",
+      "landing": "https://pip.moi.gov.tw/Publicize/Info/E1050",
+      "method": "GET",
+      "format": "pdf",
+      "files": [
+        {
+          "name": "affordability_105Q3.pdf",
+          "quarter_roc": "105Q3",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/105Q3.pdf"
+        },
+        {
+          "name": "affordability_105Q4.pdf",
+          "quarter_roc": "105Q4",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/105Q4.pdf"
+        },
+        {
+          "name": "affordability_106Q1.pdf",
+          "quarter_roc": "106Q1",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/106Q1.pdf"
+        },
+        {
+          "name": "affordability_106Q2.pdf",
+          "quarter_roc": "106Q2",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/106Q2.pdf"
+        },
+        {
+          "name": "affordability_106Q3.pdf",
+          "quarter_roc": "106Q3",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/106Q3.pdf"
+        },
+        {
+          "name": "affordability_106Q4.pdf",
+          "quarter_roc": "106Q4",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/106Q4.pdf"
+        },
+        {
+          "name": "affordability_107Q1.pdf",
+          "quarter_roc": "107Q1",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/107Q1.pdf"
+        },
+        {
+          "name": "affordability_107Q2.pdf",
+          "quarter_roc": "107Q2",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/107Q2.pdf"
+        },
+        {
+          "name": "affordability_107Q3Q4.pdf",
+          "quarter_roc": "107Q3Q4",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/107Q3Q4%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9.pdf"
+        },
+        {
+          "name": "affordability_108Q1.pdf",
+          "quarter_roc": "108Q1",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/0915-108Q1%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_108Q2.pdf",
+          "quarter_roc": "108Q2",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/108Q2%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_108Q3.pdf",
+          "quarter_roc": "108Q3",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/108Q3%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29%E6%9B%B4%E6%AD%A3.pdf"
+        },
+        {
+          "name": "affordability_108Q4.pdf",
+          "quarter_roc": "108Q4",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/108Q4%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_109Q1.pdf",
+          "quarter_roc": "109Q1",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/109Q1%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_109Q2.pdf",
+          "quarter_roc": "109Q2",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/109Q2%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E4%BF%AE%E6%AD%A3%29.pdf"
+        },
+        {
+          "name": "affordability_109Q3.pdf",
+          "quarter_roc": "109Q3",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/109Q3%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29%E6%9B%B4.pdf"
+        },
+        {
+          "name": "affordability_109Q4.pdf",
+          "quarter_roc": "109Q4",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/109Q4%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_110Q1.pdf",
+          "quarter_roc": "110Q1",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/110Q1%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_110Q2.pdf",
+          "quarter_roc": "110Q2",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/110Q2%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_110Q3.pdf",
+          "quarter_roc": "110Q3",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/110Q3%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_110Q4.pdf",
+          "quarter_roc": "110Q4",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/110Q4%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_111Q1.pdf",
+          "quarter_roc": "111Q1",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/111Q1%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_111Q2.pdf",
+          "quarter_roc": "111Q2",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/111Q2%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_111Q3.pdf",
+          "quarter_roc": "111Q3",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/111Q3%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_111Q4.pdf",
+          "quarter_roc": "111Q4",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/111Q4%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_112Q1.pdf",
+          "quarter_roc": "112Q1",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/112Q1%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_112Q2.pdf",
+          "quarter_roc": "112Q2",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/%28%E5%B9%B3%E5%8F%B0%29112Q2%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9.pdf"
+        },
+        {
+          "name": "affordability_112Q3.pdf",
+          "quarter_roc": "112Q3",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/%28%E5%B9%B3%E5%8F%B0%29112Q3%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9.pdf"
+        },
+        {
+          "name": "affordability_112Q4.pdf",
+          "quarter_roc": "112Q4",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/%28%E5%B9%B3%E5%8F%B0%29112Q4%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9.pdf"
+        },
+        {
+          "name": "affordability_113Q1.pdf",
+          "quarter_roc": "113Q1",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/%28%E5%B9%B3%E5%8F%B0%29113Q1%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9.pdf"
+        },
+        {
+          "name": "affordability_113Q2.pdf",
+          "quarter_roc": "113Q2",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/113%E5%B9%B4%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%AC%AC2%E5%AD%A3%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%291131129.pdf"
+        },
+        {
+          "name": "affordability_113Q3.pdf",
+          "quarter_roc": "113Q3",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/113%E5%B9%B4%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%AC%AC3%E5%AD%A3%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_113Q4.pdf",
+          "quarter_roc": "113Q4",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/113%E5%B9%B4%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%AC%AC4%E5%AD%A3%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_114Q1.pdf",
+          "quarter_roc": "114Q1",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/114%E5%B9%B4%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%AC%AC1%E5%AD%A3%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_114Q2.pdf",
+          "quarter_roc": "114Q2",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/114%E5%B9%B4%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%AC%AC2%E5%AD%A3%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf"
+        },
+        {
+          "name": "affordability_114Q3.pdf",
+          "quarter_roc": "114Q3",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/114Q3%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E6%8C%87%E6%A8%99%E7%B5%B1%E8%A8%88%E6%88%90%E6%9E%9C.pdf"
+        },
+        {
+          "name": "affordability_114Q4.pdf",
+          "quarter_roc": "114Q4",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/114Q4%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E6%8C%87%E6%A8%99%E7%B5%B1%E8%A8%88%E6%88%90%E6%9E%9C.pdf"
+        },
+        {
+          "name": "affordability_115Q1.pdf",
+          "quarter_roc": "115Q1",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/115Q1%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E6%8C%87%E6%A8%99%E7%B5%B1%E8%A8%88%E6%88%90%E6%9E%9C.pdf"
+        },
+        {
+          "name": "affordability_115Q2.pdf",
+          "quarter_roc": "115Q2",
+          "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/115Q2%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9.pdf"
+        }
+      ],
+      "notes": "107Q3Q4 為同一份 PDF 含兩季表格（表1=107Q3、表2=107Q4）。平台歷史查詢 API（group03/04）於 2026-12-21 測試回傳空表，故以 PDF 為準。",
+      "verified_coverage": "105Q3(2016Q3)–115Q2(2026Q2)，共 40 季、39 份 PDF",
+      "base": "倍、%",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "moi_five_bank_rate_api",
+      "agency": "內政部（不動產資訊平台）；原始資料：中央銀行",
+      "title": "五大銀行新承做購屋貸款平均利率（月）",
+      "dataset": "不動產資訊平台 > 價格指標（group06）",
+      "landing": "https://pip.moi.gov.tw/Publicize/Info/E2010",
+      "method": "GET_JSON",
+      "format": "json",
+      "files": [
+        {
+          "name": "five_bank_rate_group06.json",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/E2010Data",
+          "params": {
+            "dataGroup": "group06",
+            "f01": "090Q1",
+            "f02": "115Q4",
+            "f03": "全國,"
+          }
+        }
+      ],
+      "verified_coverage": "民國91年1月(2002-01)–115年9月(2026-09)",
+      "base": "年利率 %",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "moi_rent_index_api",
+      "agency": "內政部（不動產資訊平台）；原始資料：主計總處",
+      "title": "主計總處租金指數（CPI 房租類，平台轉載；僅供交叉核對）",
+      "dataset": "不動產資訊平台 > 價格指標（group05）",
+      "landing": "https://pip.moi.gov.tw/Publicize/Info/E2010",
+      "method": "GET_JSON",
+      "format": "json",
+      "files": [
+        {
+          "name": "rent_index_group05.json",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/E2010Data",
+          "params": {
+            "dataGroup": "group05",
+            "f01": "090Q1",
+            "f02": "115Q4",
+            "f03": "全國,"
+          }
+        }
+      ],
+      "verified_coverage": "2002-01–2026-10",
+      "base": "民國110年=100",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "moi_contract_price_avg_total",
+      "agency": "內政部（不動產資訊平台）",
+      "title": "買賣契約價格平均總價（季；縣市／鄉鎮市區／建物類型；萬元）",
+      "dataset": "不動產資訊平台 > 統計資訊整合項目下載區（T=3,K=1,N=2）",
+      "landing": "https://pip.moi.gov.tw/Publicize/Info/E3030",
+      "method": "POST_FORM_E3030",
+      "format": "csv",
+      "files": [
+        {
+          "name": "moi_contract_price_avg_total.csv",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/E3030",
+          "form": {
+            "T": "3",
+            "K": "1",
+            "N": "2",
+            "Command": "匯出CSV檔",
+            "F01": "",
+            "F01Sel": "",
+            "F02": ""
+          }
+        }
+      ],
+      "notes": "需先 GET 頁面取得 cookie 與 __RequestVerificationToken，再以同一 session POST；回傳 UTF-8 CSV，檔首可能有重複 BOM，需去除。舊縣市（臺中縣、臺南縣、高雄縣）僅出現在合併前期別。",
+      "verified_coverage": "098Q4(2009Q4)–115Q3(2026Q3)",
+      "base": "名目",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "moi_new_mortgage_rate",
+      "agency": "內政部（不動產資訊平台）",
+      "title": "本季新增購置住宅貸款平均利率（季；縣市；%）",
+      "dataset": "不動產資訊平台 > 統計資訊整合項目下載區（T=5,K=3,N=2）",
+      "landing": "https://pip.moi.gov.tw/Publicize/Info/E3030",
+      "method": "POST_FORM_E3030",
+      "format": "csv",
+      "files": [
+        {
+          "name": "moi_new_mortgage_rate.csv",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/E3030",
+          "form": {
+            "T": "5",
+            "K": "3",
+            "N": "2",
+            "Command": "匯出CSV檔",
+            "F01": "",
+            "F01Sel": "",
+            "F02": ""
+          }
+        }
+      ],
+      "notes": "需先 GET 頁面取得 cookie 與 __RequestVerificationToken，再以同一 session POST；回傳 UTF-8 CSV，檔首可能有重複 BOM，需去除。舊縣市（臺中縣、臺南縣、高雄縣）僅出現在合併前期別。",
+      "verified_coverage": "098Q1(2009Q1)–115Q1(2026Q1)",
+      "base": "名目",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "moi_new_mortgage_ltv",
+      "agency": "內政部（不動產資訊平台）",
+      "title": "本季新增購置住宅貸款平均貸款成數（季；縣市；%）",
+      "dataset": "不動產資訊平台 > 統計資訊整合項目下載區（T=5,K=3,N=3）",
+      "landing": "https://pip.moi.gov.tw/Publicize/Info/E3030",
+      "method": "POST_FORM_E3030",
+      "format": "csv",
+      "files": [
+        {
+          "name": "moi_new_mortgage_ltv.csv",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/E3030",
+          "form": {
+            "T": "5",
+            "K": "3",
+            "N": "3",
+            "Command": "匯出CSV檔",
+            "F01": "",
+            "F01Sel": "",
+            "F02": ""
+          }
+        }
+      ],
+      "notes": "需先 GET 頁面取得 cookie 與 __RequestVerificationToken，再以同一 session POST；回傳 UTF-8 CSV，檔首可能有重複 BOM，需去除。舊縣市（臺中縣、臺南縣、高雄縣）僅出現在合併前期別。",
+      "verified_coverage": "098Q1(2009Q1)–115Q1(2026Q1)",
+      "base": "名目",
+      "checked": "2026-12-21"
+    },
+    {
+      "source_id": "moi_new_mortgage_term",
+      "agency": "內政部（不動產資訊平台）",
+      "title": "本季新增購置住宅貸款平均貸款期數（季；縣市；月）",
+      "dataset": "不動產資訊平台 > 統計資訊整合項目下載區（T=5,K=3,N=4）",
+      "landing": "https://pip.moi.gov.tw/Publicize/Info/E3030",
+      "method": "POST_FORM_E3030",
+      "format": "csv",
+      "files": [
+        {
+          "name": "moi_new_mortgage_term.csv",
+          "url": "https://pip.moi.gov.tw/Publicize/Info/E3030",
+          "form": {
+            "T": "5",
+            "K": "3",
+            "N": "4",
+            "Command": "匯出CSV檔",
+            "F01": "",
+            "F01Sel": "",
+            "F02": ""
+          }
+        }
+      ],
+      "notes": "需先 GET 頁面取得 cookie 與 __RequestVerificationToken，再以同一 session POST；回傳 UTF-8 CSV，檔首可能有重複 BOM，需去除。舊縣市（臺中縣、臺南縣、高雄縣）僅出現在合併前期別。",
+      "verified_coverage": "098Q1(2009Q1)–115Q1(2026Q1)",
+      "base": "名目",
+      "checked": "2026-12-21"
+    }
+  ]
+}

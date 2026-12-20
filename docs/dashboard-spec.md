@@ -1,0 +1,20 @@
+# 互動儀表板實作規格 v1（Architect → Builder；唯一數據來源＝data/processed/*.json）
+1. **架構**：入口 `dashboard/index.html`；純靜態 HTML/CSS/vanilla JS（classic script，不用 ES module）＋手寫 SVG 圖表（`assets/charts.js` 提供 line/bar/hbar/band 共用元件）；零 CDN、外部字型、npm、後端。檔案：`dashboard/{index.html,README.md,assets/styles.css,assets/charts.js,assets/app.js,data/dashboard-data.js}`。
+2. **資料打包**：新增 `scripts/build_dashboard_data.py`，把 timeline、regions、wage_structure、scenario_baseline、meta 原封寫入 `dashboard/data/dashboard-data.js`，形式為 `window.DASHBOARD_DATA={…,_sha256:{檔名:雜湊}}`。加 `--check` 做 deep-equal 比對，不符時退出碼 1。前端不寫死任何統計值，KPI、解讀、預設值一律讀資料。
+3. **路由與聯動**：hash 路由 `#time` `#region` `#wage` `#calc` `#sources`，篩選寫入 query（例：`#region?r=TPE,HSZ&m=price_to_income&p=2026Q2`），可深連結、重新整理後還原。共用狀態為 {yearRange, regions[], highlight, measure}。地區視角點縣市會全域高亮，「以此縣市試算」帶縣市跳到 `#calc` 並預填。
+4. **ChartCard**：結構依序為標題、1 句即時解讀、圖、資訊列。資訊列含來源（機關＋表名）、單位、基準（如 2021=100）、名目或實質、實際繪製期間與旗標 chips。「ⓘ 資料來源」抽屜依 source_ids 從 meta.sources 列出 agency、title、dataset、landing、verified_coverage、checked；derived 序列另列 method 原文。
+5. **旗標**：series_break（2019）畫虛線並標「2019 統計範圍擴增」，跨 2018→2019 的增率顯示「—」。small_sample 用空心點加「*」。official_gap 斷線不補。official_zero 不排名，標「官方值為 0」。volatile_subseries 預設隱藏。其餘旗標（vintage_splice、geography*、preliminary、revised、subject_to_revision）一律用 chip 加 tooltip 顯示原文。新竹縣市的住宅價格指數顯示「官方未編製（缺口）」，不得以他序列代替。
+6. **視角一：時間與購買力**。KPI 四項：最新 CPI 年增率、最新實質月總薪資、2013→2025 住宅價格指數與名目薪資漲幅、全國最新季房價所得比。
+7. 圖 1：名目 vs 實質月薪（wage_total/_real，可切換經常性 wage_regular*；性別可切全體/男/女；預設年資料，可切月資料）。圖 2：compare_index 九條序列，以 chips 多選。預設顯示 CPI 總指數、房租、外食、住宅價格指數、名目薪資、實質薪資、薪資中位數。基準年可選 2013–2025，前端以 v÷v基×100 改基，並註明「前端改基」。圖 3：CPI 11 類（含房租），可切換指數（2021=100）與年增率，類別可勾選。三張圖共用起訖年 select。
+8. **視角二：地區對比**。縣市預設為全國、六都與新竹縣市，可展開到全部 22 縣市。指標可切換：房價所得比、房貸負擔率、買賣契約均價（dim 為空字串）、每戶可支配所得、縣市全年總薪資中位數與平均數、新增房貸利率、住宅價格指數。季/年切換：只有單一頻率的指標鎖定，期別預設最新。
+9. 圖 1：排名橫條，可依數值或地區排序，全國以參考線表示。縣市薪資的全國參考線用 wage_structure 的 ftn:median 與 mean（同母體）。圖 2：已選縣市的趨勢線。圖 3：多維對照表，取各指標最新期，可排序，欄頭標期別。資訊列註明口徑：縣市薪資為本國籍全時受僱員工、依工作地；房價所得比與負擔率為內政部中位數、家戶可支配所得口徑。
+10. **視角三：薪資結構與分布**。母體可切換 all（2013 起）或 ftn（2019 起）。名目/實質切換：有 *_real 序列就直接用；分位數與行業以「名目÷同年 cpi_all(A)×100」前端換算，並標「前端換算」。驗算：2025 年 all:median 須為 51.64。
+11. 圖 1：中位數 vs 平均數折線，加上差距柱（gap 與 ratio），並以 KPI 顯示 pct_below_mean。圖 2：分位帶狀圖（D1–D9 淺帶、Q1–Q3 深帶、中位數線），附「年 A vs 年 B」十分位成長率橫條。圖 3：產業對比，可切換資料：wage_total_industry（2005–2025，元/月）或 wage_annual_median_group 的 industry:*（2019–2025，萬元/年）。提供年度選單、排序橫條、多選趨勢，名稱取自 meta.industries。另設子分頁看特性別中位數（性別、年齡、教育、規模）。
+12. **視角四：試算輸入**。縣市取 scenario_baseline.regions，缺值項依 missing 停用並說明。總價預設為該縣市 contract_price_avg_total（2025 年均），可修改。收入基準可切換：個人年薪預設 wage_median_annual（全國用 ftn:median 2025＝60.2 萬），或家戶可支配所得預設 hh_disp_income_mean；兩者皆可加計其他家庭收入。自備款與成數雙向同步，預設 7 成。利率預設 five_bank_rate，並提供快捷改用該縣市 new_mortgage_rate。年期 10–40 年，預設 20 年，另有 30 年快捷。月生活支出預設 hh_consumption÷12，可修改。
+13. **試算輸出**：貸款額、月付金（本利均等）、總利息、房貸占月收入比、房價所得比、剩餘可支配（月收入−月付−生活支出；負值用紅字並加文字說明），另附利率 1.5–4.0% 的月付敏感度小圖。對照欄列出該縣市內政部最新季的 price_to_income 與 mortgage_burden，以及「官方標準假設試算」（7 成、20 年、五大銀行利率，套用該縣市均價與家戶平均可支配所得）。
+14. **公式與聲明**：原文顯示 assumptions.formula 與 disclaimer，並常駐「僅供情境示意，非投資或財務建議；收入未扣稅與社保費」。驗算向量：全國 1343.15 萬、7 成、2.32%、20 年 → 貸款 9,402,050 元，月付約 49,001 元；以 1,210,367 元計，負擔率 48.58%，房價所得比 11.10 倍。另一組：1000 萬、2%、30 年 → 約 36,962 元。
+15. **解讀文字**：每個視角頂部 2–3 句，每張卡片 1 句。採模板，代入當下篩選結果即時計算的數字，只描述、不推論因果、不預測。期別寫法如「2026 年第 2 季」。
+16. **視覺**：底色暖灰 #f7f6f3，卡片白底，文字 #1d1d1b 與 #5f5e5a，強調色 #257de0。系列色依序為 #257de0 #f47230 #00b894 #f2a600 #ee7fac #008a17 #6a4ce2 #ec4647；超過 3 條線時在線尾直接標名稱。數字用 tabular-nums；字型 "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui；不用漸層，不疊陰影。
+17. **響應式**：寬度 ≥1024px 時頂部分頁、兩欄卡片。<768px 時單欄，分頁改為 sticky 可橫捲分段列，控制項 ≥44px，圖高約 240px，圖例改為 chips，表格只在容器內橫捲。320px 下頁面不得橫向捲動。點擊可叫出 tooltip，支援鍵盤操作與 prefers-reduced-motion。
+18. **來源頁 `#sources`**：列出 meta.sources 20 筆、validation_summary（現為 14 PASS/4 WARN/0 FAIL）、meta.geography 口徑說明，以及 build.raw_sha256。
+19. **Builder 自測**：`build_dashboard_data.py --check` 通過；1440、768、375、320px 下無主控台錯誤、無溢出。抽查：CPI 2025＝109.6、臺北市房價所得比 2026Q2＝15.2、ftn 中位數 2025＝60.2，並跑第 14 項的驗算向量。README 寫明免建置、直接開 index.html，資料更新時重跑打包腳本。

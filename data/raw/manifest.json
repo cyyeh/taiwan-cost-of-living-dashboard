@@ -1,0 +1,793 @@
+{
+  "files": [
+    {
+      "source_id": "dgbas_cpi_basic_monthly",
+      "name": "pr0101a1m.xml",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/230555/pr0101a1m.xml",
+      "bytes": 15859175,
+      "sha256": "8c261aca8926dcb60b2669ae484e05409fe3e1a9abf4368e3da6cdeb2ad87858",
+      "downloaded_at": "2026-12-20T17:42:44+00:00"
+    },
+    {
+      "source_id": "dgbas_cpi_long_table",
+      "name": "cpispl.xls",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10315/2729/cpispl.xls",
+      "bytes": 57856,
+      "sha256": "d45065de2cb1b5660509fe4bb096ad905494fe47a09d7e4bdc287ee0ec917ee7",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_cpi_rent_table",
+      "name": "cpisplrent.xls",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10315/2729/cpisplrent.xls",
+      "bytes": 63488,
+      "sha256": "aeaa3fef043add3d06f89b944309b744d192dd1aabe550a2ef05838513558676",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_total_monthly",
+      "name": "mp05001.xml",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/230037/mp05001.xml",
+      "bytes": 1958183,
+      "sha256": "5728b5b5ba1b87240b2d7386a4f4856f8aecd12bbd5d1a547dc08a97d7b5416d",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_regular_monthly",
+      "name": "mp05002.xml",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/230037/mp05002.xml",
+      "bytes": 1965009,
+      "sha256": "0637fdd0f24eb8f631cb031d79fc9faf3fa775d09512061c9787a5bc3d0915a4",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "1-薪資及生產力統計新聞稿11412.pdf",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/1-%E8%96%AA%E8%B3%87%E5%8F%8A%E7%94%9F%E7%94%A2%E5%8A%9B%E7%B5%B1%E8%A8%88%E6%96%B0%E8%81%9E%E7%A8%BF11412.pdf",
+      "bytes": 2784403,
+      "sha256": "8cdd3da678b29d4c040de2ef2780f82263c9967d0da65e6bf0d8c882728394fa",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表1.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A81.xlsx",
+      "bytes": 17174,
+      "sha256": "43dc02c0cdcd923d1d00d57289be1246d7f09fcfdcbd974718867ca5f31de91d",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表2.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A82.xlsx",
+      "bytes": 17250,
+      "sha256": "b86584ac96cadd92032419449a86fa8c422ba110b621c2e5a69955776879305f",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表3.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A83.xlsx",
+      "bytes": 21122,
+      "sha256": "69551f1bf7fd3ddd72d9675c72d6b007f38fffe7c6ca011eaebbff1261d08641",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表4.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A84.xlsx",
+      "bytes": 21373,
+      "sha256": "8365467714692f9c1ddec7b8a2bfac7f3f3d573e2062a1da788c43d46d892229",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表5.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A85.xlsx",
+      "bytes": 13542,
+      "sha256": "94fa29443ade6945fa62faebc4992dda8c3f174b6bb4dbb7123d469a40bc5b7e",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表6.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A86.xlsx",
+      "bytes": 21655,
+      "sha256": "69be68f4e190500076b6baa8f9057b9ebfa661c5bff76bee7962ea05437a8a1e",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表7.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A87.xlsx",
+      "bytes": 29598,
+      "sha256": "cfe60958d3fb868720cdd7d91f6004617ff211115646b1e7ca55b2a1803f29b8",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表8.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A88.xlsx",
+      "bytes": 14369,
+      "sha256": "fb3c6768f7356b9d04e4035bf0e8f7b3173cb1f1bef5278ddacb167723cdf8d4",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表9.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A89.xlsx",
+      "bytes": 15014,
+      "sha256": "815d87c8bae8a37684555357afaf00f31ab03ae3c6245d5c6169560a5721cc98",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表10.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A810.xlsx",
+      "bytes": 16967,
+      "sha256": "8638dcaac3e6570f1e119ddcaf59b724207c1bc89e2d43679b33bb174e19e94a",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表11.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A811.xlsx",
+      "bytes": 16249,
+      "sha256": "a159a98ea23594bce7c406b98e08861dfacdb33b17f8a9dd1ecffe6cedb2c4b8",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表12.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A812.xlsx",
+      "bytes": 20420,
+      "sha256": "9ce3560a93ec4c4b13d8cad62e482e5f160436d20bb8d0c9f1cda02efb199102",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表13.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A813.xlsx",
+      "bytes": 20691,
+      "sha256": "26f111fb0a9ba2db7afc5c2913b01726eede217746fd3409df47e2f5b817af26",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表14.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A814.xlsx",
+      "bytes": 16162,
+      "sha256": "71f5cbef293788940f1d274bdfabd038a6bf8171f854a4b9ed9df1577ac306a0",
+      "downloaded_at": "2026-12-20T17:42:38+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表15.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A815.xlsx",
+      "bytes": 15473,
+      "sha256": "2a0b51c08bb3c9f5b63a56e5c37ac162ed54538d0f77ccc17873955e23dd4d97",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_wage_annual_release_2025",
+      "name": "表16.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/235863/%E8%A1%A816.xlsx",
+      "bytes": 16146,
+      "sha256": "3d756e1550c6348dd9102f090eb69899884024496bde22c8bba5983551a6c429",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2025",
+      "name": "表1　工業及服務業四等分位組分界點之全年總薪資-本國籍全時受僱員工.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A81%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%9B%9B%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx",
+      "bytes": 15278,
+      "sha256": "7af77890404e2d546f629ab11a343d1c885887e9837116ddb5a96703b9c51072",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2025",
+      "name": "表2　工業及服務業十等分位組分界點之全年總薪資-本國籍全時受僱員工.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A82%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%8D%81%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx",
+      "bytes": 14500,
+      "sha256": "4399a0559ccb31bbd77409da4c3044757b0634fa21a8ccc8d0050133dff6c807",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2025",
+      "name": "表3　工業及服務業四等分位組分界點之全年總薪資-全體受僱員工.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A83%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%9B%9B%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx",
+      "bytes": 14822,
+      "sha256": "c65c5e8b4bbc33912a7695943255b2ed39a855704df56b803d224b760ba29a96",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2025",
+      "name": "表4　工業及服務業十等分位組分界點之全年總薪資-全體受僱員工.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A84%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%8D%81%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx",
+      "bytes": 14660,
+      "sha256": "fa1af8d3c90b6b0c61b8616d0fb860294b8ab3b2fac6d2e5e4890e0ba0a62cf9",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2025",
+      "name": "表5　工業及服務業全年總薪資中位數-本國籍全時受僱員工按特性別分.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A85%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87%E4%B8%AD%E4%BD%8D%E6%95%B8-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E7%89%B9%E6%80%A7%E5%88%A5%E5%88%86.xlsx",
+      "bytes": 20870,
+      "sha256": "4cc6984d20979972fe0ba3085469cc5bc906002a348f64241332dda4b5fb94b4",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2025",
+      "name": "表6　工業及服務業全年總薪資中位數-全體受僱員工按特性別分.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A86%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87%E4%B8%AD%E4%BD%8D%E6%95%B8-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E7%89%B9%E6%80%A7%E5%88%A5%E5%88%86.xlsx",
+      "bytes": 20676,
+      "sha256": "551a230c25142e73763501fef7ec3fd6a8abf74d830b8f8e8d6c3fc3535f61de",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2025",
+      "name": "表7　工業及服務業四等分位組分界點之全年總薪資-本國籍全時受僱員工按特性別分.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A87%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%9B%9B%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E7%89%B9%E6%80%A7%E5%88%A5%E5%88%86.xlsx",
+      "bytes": 22668,
+      "sha256": "b7c053e07ab78c428d60750d907d83c8729093624adef8c3b8c3864178937672",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2025",
+      "name": "表8　工業及服務業四等分位組分界點之全年總薪資-全體受僱員工按特性別分.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A88%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%9B%9B%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E7%89%B9%E6%80%A7%E5%88%A5%E5%88%86.xlsx",
+      "bytes": 22739,
+      "sha256": "eceaed9947f0ebf98d10af7061a493491c5ee522b5af977bf811129022bf7b84",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2025",
+      "name": "表9　工業及服務業全年總薪資-本國籍全時受僱員工按市縣別分.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236912/%E8%A1%A89%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E5%B8%82%E7%B8%A3%E5%88%A5%E5%88%86.xlsx",
+      "bytes": 27810,
+      "sha256": "257c748a96db4920aa107c7ec724f7b0cc6c0ad4eec37761401e54e2e21bbcc1",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2023",
+      "name": "表1　工業及服務業四等分位組分界點之全年總薪資-全體受僱員工.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/234206/%E8%A1%A81%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%9B%9B%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx",
+      "bytes": 17087,
+      "sha256": "0a1ebb2b3d2b25770b0dc0023f5e28f6a3e77879a81fba0bac6bdbad839713b6",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2023",
+      "name": "表2　工業及服務業十等分位組分界點之全年總薪資-全體受僱員工.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/234206/%E8%A1%A82%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%8D%81%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx",
+      "bytes": 15883,
+      "sha256": "755e861387db58fd9615334bf5ff6bbe59b2e8b389c4f4c9661f3da383b675bc",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2023",
+      "name": "表3　工業及服務業全年總薪資中位數-全體受僱員工.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/234206/%E8%A1%A83%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87%E4%B8%AD%E4%BD%8D%E6%95%B8-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx",
+      "bytes": 23068,
+      "sha256": "9ea9e6f3badc0c42effa80021e98134d5a22fe0e439d3408023ea107d8a3b110",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2023",
+      "name": "表4　工業及服務業全年總薪資中位數-本國籍全時受僱員工.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/234206/%E8%A1%A84%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87%E4%B8%AD%E4%BD%8D%E6%95%B8-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5.xlsx",
+      "bytes": 19546,
+      "sha256": "4d82ef3a8d4cb8edf8eb5d2d3451d4a48b98fa78b2088898d6e52d3395d0afff",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2023",
+      "name": "表5　工業及服務業四等分位組分界點之全年總薪資-全體受僱員工按特性別分.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/234206/%E8%A1%A85%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%9B%9B%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E5%85%A8%E9%AB%94%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E7%89%B9%E6%80%A7%E5%88%A5%E5%88%86.xlsx",
+      "bytes": 24676,
+      "sha256": "977adf19cdac53299f481a2768f657585b58d4e0eba7b1aaa153faabe8e7f6fc",
+      "downloaded_at": "2026-12-20T17:42:39+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2023",
+      "name": "表6　工業及服務業四等分位組分界點之全年總薪資-本國籍全時受僱員工按特性別分.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/234206/%E8%A1%A86%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%9B%9B%E7%AD%89%E5%88%86%E4%BD%8D%E7%B5%84%E5%88%86%E7%95%8C%E9%BB%9E%E4%B9%8B%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E7%89%B9%E6%80%A7%E5%88%A5%E5%88%86.xlsx",
+      "bytes": 23976,
+      "sha256": "9aef967b21bd0d63573f4dd965f6436a0461e333f90213b9ebbbda40d18347c0",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "dgbas_earnings_median_2023",
+      "name": "表7　工業及服務業全年總薪資-本國籍全時受僱員工按縣市別分.xlsx",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/234206/%E8%A1%A87%E3%80%80%E5%B7%A5%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E5%85%A8%E5%B9%B4%E7%B8%BD%E8%96%AA%E8%B3%87-%E6%9C%AC%E5%9C%8B%E7%B1%8D%E5%85%A8%E6%99%82%E5%8F%97%E5%83%B1%E5%93%A1%E5%B7%A5%E6%8C%89%E7%B8%A3%E5%B8%82%E5%88%A5%E5%88%86.xlsx",
+      "bytes": 27718,
+      "sha256": "51e00b60024959d06e7c1f83db10569f09851ca0047cbc7c83eee5e991a7e872",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "dgbas_fies_key_indicators",
+      "name": "001-家庭收支重要指標.csv",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/232214/001-%E5%AE%B6%E5%BA%AD%E6%94%B6%E6%94%AF%E9%87%8D%E8%A6%81%E6%8C%87%E6%A8%99.csv",
+      "bytes": 5990,
+      "sha256": "fdb6c637bfb0b36aff5896887ed072e97c32897ccb7587084ba436822c158ca9",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "dgbas_fies_disp_income_by_county",
+      "name": "006-平均每戶可支配所得按區域別分.csv",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/232214/006-%E5%B9%B3%E5%9D%87%E6%AF%8F%E6%88%B6%E5%8F%AF%E6%94%AF%E9%85%8D%E6%89%80%E5%BE%97%E6%8C%89%E5%8D%80%E5%9F%9F%E5%88%A5%E5%88%86.csv",
+      "bytes": 6006,
+      "sha256": "8b500ae1b31760d9720936cdc0dab668b55f61b45e8417fae2a90f0c24556140",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_hpi_api",
+      "name": "hpi_group11.json",
+      "url": "https://pip.moi.gov.tw/Publicize/Info/E2010Data",
+      "params": {
+        "dataGroup": "group11",
+        "f01": "101Q1",
+        "f02": "115Q4",
+        "f03": "全國,臺北市,新北市,桃園市,臺中市,臺南市,高雄市,"
+      },
+      "bytes": 4219,
+      "sha256": "650af690cb6fa6c599d355e0cfb1d0bef53b1def3d3200c093834aa524fb0b69",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_hpi_release_pdf",
+      "name": "hpi_115Q2.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/115Q2%E4%BD%8F%E5%AE%85%E5%83%B9%E6%A0%BC%E6%8C%87%E6%95%B8%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9.pdf",
+      "bytes": 602103,
+      "sha256": "62a18ea4f97811ecbac900c338a3ab14f2b49dd85543e434c24761ad47076def",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_105Q3.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/105Q3.pdf",
+      "quarter_roc": "105Q3",
+      "bytes": 331419,
+      "sha256": "2b26a68529c3ac394a6388daeec0f634803e21e298c4886a45a294912afeef8f",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_105Q4.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/105Q4.pdf",
+      "quarter_roc": "105Q4",
+      "bytes": 331223,
+      "sha256": "2548680bd6e1f2d86b3895e6a174d578198df16f2c4bd8d62800e701ff678533",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_106Q1.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/106Q1.pdf",
+      "quarter_roc": "106Q1",
+      "bytes": 331755,
+      "sha256": "ebfb55c2c48f80a1ba9ba8ebb6103d7c3307c01ee27d3d56b5433da8cc7217f0",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_106Q2.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/106Q2.pdf",
+      "quarter_roc": "106Q2",
+      "bytes": 387082,
+      "sha256": "2c2424761b4a2f81352ba622531bfd6c2e30dc725524b64bd32274d039c86194",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_106Q3.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/106Q3.pdf",
+      "quarter_roc": "106Q3",
+      "bytes": 299001,
+      "sha256": "3b103506a5ce58938268683164a05c3ac205c9c3c1cc8f94747167569faa9e94",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_106Q4.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/106Q4.pdf",
+      "quarter_roc": "106Q4",
+      "bytes": 332369,
+      "sha256": "6746ca30ac46216ccb0053a33f88ed1e77650c16360edbe69742e380b42c77be",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_107Q1.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/107Q1.pdf",
+      "quarter_roc": "107Q1",
+      "bytes": 353909,
+      "sha256": "1a6d8ca1464aaf2ac89c26f5c6d77be9f2761e2c25fcddf00a478f0be45917ec",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_107Q2.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/107Q2.pdf",
+      "quarter_roc": "107Q2",
+      "bytes": 354468,
+      "sha256": "a45c14d997f1fd81c847cd5e684084cde6e1830628130b42f9b8758a54a62ef7",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_107Q3Q4.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/107Q3Q4%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9.pdf",
+      "quarter_roc": "107Q3Q4",
+      "bytes": 336617,
+      "sha256": "564dd003b8396765613dcec189ff6e0159d317024efafccf0249e8f54de23609",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_108Q1.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/0915-108Q1%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "108Q1",
+      "bytes": 263747,
+      "sha256": "76f4fce8527ba20c1c0053d4e28799a4b7201b5290028939ac2dc96200465a67",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_108Q2.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/108Q2%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "108Q2",
+      "bytes": 264994,
+      "sha256": "0e9c903558f14f33063c1cc42b584f6910edf228334029f4250d483ec8cb5b57",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_108Q3.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/108Q3%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29%E6%9B%B4%E6%AD%A3.pdf",
+      "quarter_roc": "108Q3",
+      "bytes": 159622,
+      "sha256": "fd0d70c735f21f0655765e6b5f4308845a92f2687944f290fbba503f8b1090e6",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_108Q4.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/108Q4%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "108Q4",
+      "bytes": 163247,
+      "sha256": "0e8a1ce7796f43b4c58650ea2423bb9db434b6c904d99f40f7c7371d19cd240f",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_109Q1.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/109Q1%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "109Q1",
+      "bytes": 222419,
+      "sha256": "4b4bd7aba78bd706a8795e84bb1e3e54d30030a07c3eb8ead388c17f88350606",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_109Q2.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/109Q2%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E4%BF%AE%E6%AD%A3%29.pdf",
+      "quarter_roc": "109Q2",
+      "bytes": 272872,
+      "sha256": "d8a228defd9837cb9f319b77f956f8d7e555b7f13e89665fb504c466170d1bd7",
+      "downloaded_at": "2026-12-20T17:42:40+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_109Q3.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/109Q3%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29%E6%9B%B4.pdf",
+      "quarter_roc": "109Q3",
+      "bytes": 308584,
+      "sha256": "703150ef41135857dead02bfb1f6df3fa2334d98b4bab082c2c7973a5b7334df",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_109Q4.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/109Q4%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "109Q4",
+      "bytes": 361279,
+      "sha256": "02d3843552810913ba420f2db5343a264cf52fb0b530edce20a16641344c6b94",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_110Q1.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/110Q1%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "110Q1",
+      "bytes": 324021,
+      "sha256": "8f22a2519b0a4ae3705624b3715ffcedd62b6be1aa6749702141134c8576fcd8",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_110Q2.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/110Q2%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "110Q2",
+      "bytes": 383158,
+      "sha256": "056bc1bd3bb1047aa9c3780e018a4d3685e0d3ed5419e74d4d994443e47292f9",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_110Q3.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/110Q3%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "110Q3",
+      "bytes": 368470,
+      "sha256": "c148f1ac63dc59d27737a0ec5ecd17af06a2c7aff38692367171a41a7bf3d12f",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_110Q4.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/110Q4%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "110Q4",
+      "bytes": 365387,
+      "sha256": "5e894b5a288fd0230990e2c3e13927efe72b03adab6bf75b21870aae96403f70",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_111Q1.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/111Q1%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "111Q1",
+      "bytes": 560999,
+      "sha256": "cc2e057e03c66588f067712208da95f1ad3497a6a14fd4b9b120d86398b99a91",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_111Q2.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/111Q2%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "111Q2",
+      "bytes": 364742,
+      "sha256": "20798144f2f9561e5b5e5116913e800f2a62977797f63c6cf6858319148474cb",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_111Q3.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/111Q3%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "111Q3",
+      "bytes": 245448,
+      "sha256": "b7c9d4ddd84ae59132a0cc727e7c7092019d22ab7be0180b7d622622196b7fec",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_111Q4.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/111Q4%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "111Q4",
+      "bytes": 362529,
+      "sha256": "ea7d2e9fb70a0635b59a71f3898f70bb7035df9c544fbd94f5bcccdbd90d5772",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_112Q1.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/112Q1%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "112Q1",
+      "bytes": 369535,
+      "sha256": "2234aac17f6e99d12fb1e608782df627596b03c5328639e5075589ef0b16042c",
+      "downloaded_at": "2026-12-20T17:42:42+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_112Q2.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/%28%E5%B9%B3%E5%8F%B0%29112Q2%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9.pdf",
+      "quarter_roc": "112Q2",
+      "bytes": 239461,
+      "sha256": "ece4dd5206e4adcce602a9489be877ba91ae6debc889f6f89a4b1b6619d2ab46",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_112Q3.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/%28%E5%B9%B3%E5%8F%B0%29112Q3%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9.pdf",
+      "quarter_roc": "112Q3",
+      "bytes": 218811,
+      "sha256": "c64c4094593926de6f4e0a204c7d584461063e2bea91a74b65589a7253d9086e",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_112Q4.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/%28%E5%B9%B3%E5%8F%B0%29112Q4%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9.pdf",
+      "quarter_roc": "112Q4",
+      "bytes": 207444,
+      "sha256": "3ace3d4685e8f7ee6ba4b5f51535acb8f3c668a804e9d858b9c37ae3f201717c",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_113Q1.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/%28%E5%B9%B3%E5%8F%B0%29113Q1%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9.pdf",
+      "quarter_roc": "113Q1",
+      "bytes": 229348,
+      "sha256": "06b19217993f484e50cb0838fc4464762a209e0113397dc1e65842b65a0fac2d",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_113Q2.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/113%E5%B9%B4%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%AC%AC2%E5%AD%A3%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%291131129.pdf",
+      "quarter_roc": "113Q2",
+      "bytes": 212572,
+      "sha256": "1029de561685ad4d1018afd69958c137526cf0a3d79daaa938cc8ee84e7d9827",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_113Q3.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/113%E5%B9%B4%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%AC%AC3%E5%AD%A3%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "113Q3",
+      "bytes": 212139,
+      "sha256": "448cee3677db82c3f6cbb2c978c78e44ddb6d0cfbdc6743742d4b7e1f7e4c9ca",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_113Q4.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/113%E5%B9%B4%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%AC%AC4%E5%AD%A3%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "113Q4",
+      "bytes": 206891,
+      "sha256": "08db7ffc456188c83924eeeab548bd16733c733f8939c6643d5c1e3170d09930",
+      "downloaded_at": "2026-12-20T17:42:42+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_114Q1.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/114%E5%B9%B4%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%AC%AC1%E5%AD%A3%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "114Q1",
+      "bytes": 211135,
+      "sha256": "7c0195cbb0842dbfa161ba7e89d347b985f0d80a68690d0ae75e91a528fe61ef",
+      "downloaded_at": "2026-12-20T17:42:42+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_114Q2.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/114%E5%B9%B4%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%AC%AC2%E5%AD%A3%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9%28%E5%B9%B3%E5%8F%B0%29.pdf",
+      "quarter_roc": "114Q2",
+      "bytes": 203471,
+      "sha256": "eec286e8c36a700df4027561eceb1dc163aa735bd1826ba2e2f1cc55836b9e16",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_114Q3.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/114Q3%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E6%8C%87%E6%A8%99%E7%B5%B1%E8%A8%88%E6%88%90%E6%9E%9C.pdf",
+      "quarter_roc": "114Q3",
+      "bytes": 212594,
+      "sha256": "fee0aa0f5eb99be0007befebc77f3af85fd830c4347386e1d9b74e1a971e6941",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_114Q4.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/114Q4%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E6%8C%87%E6%A8%99%E7%B5%B1%E8%A8%88%E6%88%90%E6%9E%9C.pdf",
+      "quarter_roc": "114Q4",
+      "bytes": 312466,
+      "sha256": "62b961f170cde4c3b39f863e2da114fba9b33fda899110eb8faca41d2668c66e",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_115Q1.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/115Q1%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E6%8C%87%E6%A8%99%E7%B5%B1%E8%A8%88%E6%88%90%E6%9E%9C.pdf",
+      "quarter_roc": "115Q1",
+      "bytes": 309670,
+      "sha256": "06fe6cec86e8eb076e4a96ac6365db1215a2eff2cfa3ed11e8cd451def0f1be1",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_affordability_pdf",
+      "name": "affordability_115Q2.pdf",
+      "url": "https://pip.moi.gov.tw/Upload/CustomFile/Doc/115Q2%E6%88%BF%E5%83%B9%E8%B2%A0%E6%93%94%E8%83%BD%E5%8A%9B%E7%99%BC%E5%B8%83%E5%85%A7%E5%AE%B9.pdf",
+      "quarter_roc": "115Q2",
+      "bytes": 307003,
+      "sha256": "fcb82c30f154daa9fd0fff7d85cc71d06d0ea4e1600b8f3535d467835d3ebd86",
+      "downloaded_at": "2026-12-20T17:42:42+00:00"
+    },
+    {
+      "source_id": "moi_five_bank_rate_api",
+      "name": "five_bank_rate_group06.json",
+      "url": "https://pip.moi.gov.tw/Publicize/Info/E2010Data",
+      "params": {
+        "dataGroup": "group06",
+        "f01": "090Q1",
+        "f02": "115Q4",
+        "f03": "全國,"
+      },
+      "bytes": 5543,
+      "sha256": "a27b3165efcc40815bf0343d305bbe54b8557bb2313428fddfa09f1271e2cafe",
+      "downloaded_at": "2026-12-20T17:42:41+00:00"
+    },
+    {
+      "source_id": "moi_rent_index_api",
+      "name": "rent_index_group05.json",
+      "url": "https://pip.moi.gov.tw/Publicize/Info/E2010Data",
+      "params": {
+        "dataGroup": "group05",
+        "f01": "090Q1",
+        "f02": "115Q4",
+        "f03": "全國,"
+      },
+      "bytes": 5913,
+      "sha256": "ff898f9ea56d3643decb002788bc273bd1b788357038b69af4fe1da2400e8851",
+      "downloaded_at": "2026-12-20T17:42:42+00:00"
+    },
+    {
+      "source_id": "moi_contract_price_avg_total",
+      "name": "moi_contract_price_avg_total.csv",
+      "url": "https://pip.moi.gov.tw/Publicize/Info/E3030",
+      "form": {
+        "T": "3",
+        "K": "1",
+        "N": "2",
+        "Command": "匯出CSV檔",
+        "F01": "",
+        "F01Sel": "",
+        "F02": ""
+      },
+      "bytes": 1635444,
+      "sha256": "37f9b38e82a5584f421b39232ce28e29b82d5276b14e54dc06be8565378f8a58",
+      "downloaded_at": "2026-12-20T17:43:07+00:00"
+    },
+    {
+      "source_id": "moi_new_mortgage_rate",
+      "name": "moi_new_mortgage_rate.csv",
+      "url": "https://pip.moi.gov.tw/Publicize/Info/E3030",
+      "form": {
+        "T": "5",
+        "K": "3",
+        "N": "2",
+        "Command": "匯出CSV檔",
+        "F01": "",
+        "F01Sel": "",
+        "F02": ""
+      },
+      "bytes": 39800,
+      "sha256": "9a4652351e916229b7edc7ecf3565e46c2773356ce5926ef48ddcc2024e7ac7a",
+      "downloaded_at": "2026-12-20T17:43:06+00:00"
+    },
+    {
+      "source_id": "moi_new_mortgage_ltv",
+      "name": "moi_new_mortgage_ltv.csv",
+      "url": "https://pip.moi.gov.tw/Publicize/Info/E3030",
+      "form": {
+        "T": "5",
+        "K": "3",
+        "N": "3",
+        "Command": "匯出CSV檔",
+        "F01": "",
+        "F01Sel": "",
+        "F02": ""
+      },
+      "bytes": 36880,
+      "sha256": "b5c4cc4ba605504bebdf5444ed953c220f625151ce63fe1aff8d28d876f33751",
+      "downloaded_at": "2026-12-20T17:43:08+00:00"
+    },
+    {
+      "source_id": "moi_new_mortgage_term",
+      "name": "moi_new_mortgage_term.csv",
+      "url": "https://pip.moi.gov.tw/Publicize/Info/E3030",
+      "form": {
+        "T": "5",
+        "K": "3",
+        "N": "4",
+        "Command": "匯出CSV檔",
+        "F01": "",
+        "F01Sel": "",
+        "F02": ""
+      },
+      "bytes": 38443,
+      "sha256": "727822e41a57efbcccd4de1df3c8c8c1d4b2c3ad20719d671b6d81c0c149db37",
+      "downloaded_at": "2026-12-20T17:43:11+00:00"
+    }
+  ]
+}

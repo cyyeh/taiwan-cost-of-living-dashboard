@@ -1,0 +1,4 @@
+et-xmlfile==2.0.0
+openpyxl==3.1.5
+pypdf==6.13.2
+xlrd==2.0.2
